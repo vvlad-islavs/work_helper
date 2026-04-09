@@ -1,0 +1,193 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:4948527848224421901",
+      "lastPropertyId": "5:3363117211876697344",
+      "name": "TaskDto",
+      "properties": [
+        {
+          "id": "1:2978978793239033296",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4686013149543669128",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:1467004632870729534",
+          "name": "isDone",
+          "type": 1
+        },
+        {
+          "id": "4:3082696438607722370",
+          "name": "createdAtMs",
+          "type": 6
+        },
+        {
+          "id": "5:3363117211876697344",
+          "name": "priorityIndex",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:4795064339587394714",
+      "lastPropertyId": "6:8537570189523348942",
+      "name": "NoteDto",
+      "properties": [
+        {
+          "id": "1:8079070134328130812",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:30987556972644121",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:3049451670990052069",
+          "name": "body",
+          "type": 9
+        },
+        {
+          "id": "4:8852899229592157933",
+          "name": "createdAtMs",
+          "type": 6
+        },
+        {
+          "id": "5:3695908549175172516",
+          "name": "isPinned",
+          "type": 1
+        },
+        {
+          "id": "6:8537570189523348942",
+          "name": "checklistJson",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:3481119715914915235",
+      "lastPropertyId": "5:3323268923899672363",
+      "name": "ExpenseDto",
+      "properties": [
+        {
+          "id": "1:7116612749035359521",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1338796494451229830",
+          "name": "amountCents",
+          "type": 6
+        },
+        {
+          "id": "3:9221707040774411096",
+          "name": "categoryIndex",
+          "type": 6
+        },
+        {
+          "id": "4:361163707784382113",
+          "name": "dateMs",
+          "type": 6
+        },
+        {
+          "id": "5:3323268923899672363",
+          "name": "comment",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:6812233990860115275",
+      "lastPropertyId": "5:3433552570871939106",
+      "name": "EventDto",
+      "properties": [
+        {
+          "id": "1:3868731978789776592",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:655232569062092647",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:1041056963404172868",
+          "name": "startMs",
+          "type": 6
+        },
+        {
+          "id": "4:4759550477592955442",
+          "name": "durationMinutes",
+          "type": 6
+        },
+        {
+          "id": "5:3433552570871939106",
+          "name": "isWork",
+          "type": 1
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:9001384973854322057",
+      "lastPropertyId": "5:1537210044448658798",
+      "name": "LinkDto",
+      "properties": [
+        {
+          "id": "1:1237759456412659836",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7679924387142843739",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:4490249177857136511",
+          "name": "url",
+          "type": 9
+        },
+        {
+          "id": "4:5271553724089199779",
+          "name": "iconIndex",
+          "type": 6
+        },
+        {
+          "id": "5:1537210044448658798",
+          "name": "createdAtMs",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "5:9001384973854322057",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
